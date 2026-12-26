@@ -4,7 +4,9 @@
 
 回表按工号、门店编号这类固定编号找行，按列名找列。只有一份改动的格子直接填回去，几份表填得不一样的，留给你选。
 
-**[下载回表](https://github.com/humburrr/HuiBiao/raw/refs/heads/main/index.html)** · 用新版 Chrome 或 Edge 打开下载的 `index.html`。一个文件就够了，可以断网用。
+**[在线使用](https://humburrr.github.io/HuiBiao/)** · **[下载离线版](https://github.com/humburrr/HuiBiao/releases/latest/download/index.html)**
+
+离线用只需一个文件。下载后用新版 Chrome 或 Edge 打开 `index.html`，断网也能合表。
 
 ## 试一下
 
